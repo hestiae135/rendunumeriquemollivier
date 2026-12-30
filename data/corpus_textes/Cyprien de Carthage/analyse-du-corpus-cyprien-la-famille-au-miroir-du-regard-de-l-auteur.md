@@ -22,7 +22,7 @@ Le corpus analysé est le fichier de travail fourni : une base de 17 fiches d'ex
 - **lecture par genre et par date** : traités (Ad Donatum, de lapsis, De opere et eleemosynis, De habitu virginum, De zelo et livore, Ad Quirinum) vs lettres (Ep. 4, 24, 40, 52) ;
 - **lecture du commentaire de l'annotateur** : les champs « idée » et « relate ? » ont été traités comme des hypothèses de recherche à discuter, non comme des conclusions.
 
-Limites : le corpus est un échantillon de travail (extraits sélectionnés, donc biais de sélection assumé) ; les éditions sont hétérogènes (Sources Chrétiennes, Belles Lettres, Corpus Christianorum, Patrologia Latina via un mémoire), ce qui peut introduire des divergences de traduction et de numérotation ; deux fiches portent la mention « mémoire de Vanessa Kirch(h) » avec deux graphies différentes, à vérifier.
+Limites : le corpus est un échantillon de travail (extraits sélectionnés, donc biais de sélection assumé) ; les éditions sont hétérogènes (Sources Chrétiennes, Belles Lettres, Corpus Christianorum, Patrologia Latina via un mémoire), ce qui peut introduire des divergences de traduction et de numérotation.
 
 ## Constats
 
@@ -86,7 +86,7 @@ Figures :
 | Cyprien, De habitu virginum, Patrologia Latina t. 4 (Migne), utilisé via mémoire de Vanessa Kirsch | 3/5 | Éd. 1868 |
 | [Cyprien, La Jalousie et l'Envie, trad. M. Poirier, Sources Chrétiennes n° 223](https://www.sourceschretiennes.mom.fr/) | 5/5 | Éd. 1978 |
 
-**Conflits et réserves.** (1) L'édition Migne 1868 pour De habitu virginum est la moins fiable du corpus : une édition moderne (Sources Chrétiennes n° 398, éd. D. et P. Petouraud, 1993) est disponible et devrait être substituée. (2) La graphie du mémoire (« Kirsch »/« Kirch ») est incohérente entre deux fiches. (3) Les datations sont celles du corpus ; elles sont conformes à la communis opinio (Ad Donatum v. 246 ; de lapsis et Ad Donatum en 251 ; De habitu virginum et Ad Quirinum 248-249 ; lettres 250-253), mais deux fiches portent « 253. » avec un point, à homogénéiser. (4) Les extraits d'Ep. 24 sont en réalité de la main de Caldonius (destinataire Cyprien), pas de Cyprien lui-même : le corpus les attribue à l'œuvre « Lettres », mais l'analyse du « regard de l'auteur » doit les traiter comme correspondance reçue.
+**Conflits et réserves.** (1) L'édition Migne 1868 pour De habitu virginum est la moins fiable du corpus : une édition moderne (Sources Chrétiennes n° 398, éd. D. et P. Petouraud, 1993) est disponible et devrait être substituée. (2) Les datations sont celles du corpus ; elles sont conformes à la communis opinio (Ad Donatum v. 246 ; de lapsis et Ad Donatum en 251 ; De habitu virginum et Ad Quirinum 248-249 ; lettres 250-253), mais deux fiches portent « 253. » avec un point, à homogénéiser. (3) Les extraits d'Ep. 24 sont en réalité de la main de Caldonius (destinataire Cyprien), pas de Cyprien lui-même : le corpus les attribue à l'œuvre « Lettres », mais l'analyse du « regard de l'auteur » doit les traiter comme correspondance reçue.
 
 ## Questions ouvertes
 
